@@ -103,10 +103,10 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.0.10",
+    version: "1.0.13",
     updated: "2026-12-17",
     downloads: {
-      windows: { url: RELEASES + "walkthrough-studio-v1.0.10/WalkthroughStudio-Setup-1.0.10.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.10.exe" },
+      windows: { url: RELEASES + "walkthrough-studio-v1.0.13/WalkthroughStudio-Setup-1.0.13.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.13.exe" },
     },
     requirements: {
       windows: {
@@ -115,6 +115,17 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.0.13",
+        date: "2026-12-17",
+        downloads: {
+          windows: { url: RELEASES + "walkthrough-studio-v1.0.13/WalkthroughStudio-Setup-1.0.13.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.13.exe" },
+        },
+        notes: {
+          ru: ["Выбор плейлиста или создание нового при загрузке на YouTube", "Кнопка «Сделать Shorts» (1–5) у любого готового видео", "Кнопка «Попросить Claude» — тексты для YouTube одним нажатием", "Загрузка на YouTube для всех готовых эпизодов", "Очередь на ночь стала проще: подсказка в 3 шага, всё отмечено сразу"],
+          en: ["Pick a playlist or create a new one when uploading to YouTube", "“Make Shorts” button (1–5) for any finished video", "“Ask Claude” button — YouTube texts in one click", "YouTube upload for every finished episode", "Simpler night queue: 3-step guide, everything ticked by default"],
+        },
+      },
       {
         version: "1.0.10",
         date: "2026-12-17",
