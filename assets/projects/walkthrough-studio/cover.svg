@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14121f"/>
+      <stop offset="1" stop-color="#08080d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.68" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#ffd23f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="red" cx="0.12" cy="0.1" r="0.4">
+      <stop offset="0" stop-color="#ff3b5c" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff3b5c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffd23f" stroke-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="clip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a2840"/>
+      <stop offset="1" stop-color="#1a1928"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#red)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+
+  <!-- кадр-превью с плеем, как на иконке программы -->
+  <g transform="translate(560 150)">
+    <rect width="560" height="315" rx="26" fill="#0d0d14" stroke="#ffd23f" stroke-width="10"/>
+    <path d="M240 112v92l80-46z" fill="#fff"/>
+    <circle cx="520" cy="-10" r="22" fill="#ff3b5c"/>
+    <text x="34" y="282" fill="#ffd23f" font-family="Impact, Arial Black, sans-serif" font-size="42" stroke="#000" stroke-width="6" paint-order="stroke">PART 2</text>
+  </g>
+
+  <!-- монтажная лента: обычная игра, таймлапс, вырезанные паузы -->
+  <g transform="translate(560 510)">
+    <rect width="300" height="30" rx="8" fill="#e8e6f2"/>
+    <rect x="308" width="60" height="30" rx="8" fill="#ffd23f"/>
+    <rect x="376" width="36" height="30" rx="8" fill="#ff3b5c" opacity="0.85"/>
+    <rect x="420" width="140" height="30" rx="8" fill="url(#clip)"/>
+  </g>
+
+  <!-- REC и таймкод -->
+  <g transform="translate(160 300)" font-family="Cascadia Mono, Consolas, monospace">
+    <rect width="250" height="58" rx="14" fill="#0d0d14" stroke="#2d2b40"/>
+    <circle cx="34" cy="29" r="9" fill="#ff3b5c"/>
+    <text x="56" y="38" fill="#ff3b5c" font-size="22" font-weight="700">REC</text>
+    <text x="112" y="38" fill="#e8e6f2" font-size="22">00:42:17</text>
+  </g>
+  <g transform="translate(160 390)" font-family="Segoe UI, Noto Sans, sans-serif">
+    <rect width="250" height="96" rx="16" fill="#0d0d14" stroke="#2d2b40"/>
+    <text x="24" y="52" fill="#3ee08f" font-size="38" font-weight="700">−24%</text>
+    <text x="24" y="78" fill="#8a87a3" font-size="16">time saved</text>
+  </g>
+</svg>

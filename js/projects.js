@@ -60,6 +60,75 @@ const RELEASES = "https://github.com/tinytideconnect-rgb/tinytideconnect-rgb.git
 
 window.PROJECTS = [
   {
+    id: "walkthrough-studio",
+    title: "Walkthrough Studio",
+    short: {
+      ru: "Монтаж прохождений из записей OBS с помощью Claude: паузы вырезаны, тишина в таймлапсе, превью и тексты для YouTube.",
+      en: "Edit walkthroughs from OBS recordings with Claude: pauses cut, quiet parts as timelapse, thumbnails and YouTube texts.",
+    },
+    description: {
+      ru:
+        "Walkthrough Studio превращает длинную запись прохождения из OBS в готовое видео для YouTube. Выберите запись — Claude Code смонтирует её по скиллу walkthrough-edit: вырежет паузы и загрузки, ускорит тихую игру таймлапсом, поставит титр «ИГРА / ЧАСТЬ N» и концовку, сделает превью из настоящих кадров.\n\n" +
+        "Слева — плеер, статистика монтажа (сколько вырезано, где таймлапс, на сколько короче) и этапы с оценкой времени до готового. Справа — чат Claude Code прямо в окне: можно попросить правки, и программа сохранит каждую версию видео.\n\n" +
+        "Видео из нескольких файлов (30-1, 30-2…), свои материалы — картинки, музыку, вставки. Для YouTube — три варианта названия, описание с главами и теги, загрузка на канал одной кнопкой, вертикальные Shorts из лучших моментов.\n\n" +
+        "Очередь на ночь: отметьте эпизоды, выберите время — к утру всё смонтировано. Программа сама замечает новые записи OBS, следит за местом на диске и присылает уведомления в Windows и на телефон (ntfy).\n\n" +
+        "Установщик сам поставит всё нужное: ffmpeg, Python, распознавание речи Whisper и скилл монтажа. Интерфейс на 7 языках.",
+      en:
+        "Walkthrough Studio turns a long OBS walkthrough recording into a finished YouTube video. Pick a recording and Claude Code edits it with the walkthrough-edit skill: it cuts pauses and loading screens, speeds quiet gameplay up as a timelapse, adds a “GAME / PART N” title and end card, and makes thumbnails from real frames.\n\n" +
+        "On the left: the player, edit stats (how much was cut, where the timelapse is, how much shorter) and the steps with an estimate of the time left. On the right: the Claude Code chat right in the window — ask for changes and the app keeps every version of the video.\n\n" +
+        "Videos made of several files (30-1, 30-2…), your own materials — images, music, inserts. For YouTube: three title options, a description with chapters and tags, one-click upload to your channel, vertical Shorts from the best moments.\n\n" +
+        "Night queue: tick the episodes, pick a time — everything is edited by morning. The app notices new OBS recordings, watches your disk space and sends notifications to Windows and your phone (ntfy).\n\n" +
+        "The installer sets up everything it needs: ffmpeg, Python, Whisper speech recognition and the editing skill. The interface comes in 7 languages.",
+    },
+    category: { ru: "Видео", en: "Video" },
+    tags: { ru: ["Claude Code", "OBS", "Монтаж", "YouTube", "Прохождения"], en: ["Claude Code", "OBS", "Video editing", "YouTube", "Walkthroughs"] },
+    colors: ["#14121f", "#ffd23f"],
+    icon: "assets/projects/walkthrough-studio/icon.svg",
+    cover: "assets/projects/walkthrough-studio/cover.svg",
+    // Скриншоты сняты на обоих языках интерфейса — показываем на языке посетителя.
+    screenshots: {
+      ru: [
+        { src: "assets/projects/walkthrough-studio/pc-ru-1-episodes.jpg", caption: "Эпизоды, серии игр и общая статистика" },
+        { src: "assets/projects/walkthrough-studio/pc-ru-2-workspace.jpg", caption: "Рабочее пространство: видео и статистика монтажа слева, Claude Code справа" },
+        { src: "assets/projects/walkthrough-studio/pc-ru-3-youtube.jpg", caption: "Названия, описание с главами и теги для YouTube" },
+        { src: "assets/projects/walkthrough-studio/pc-ru-4-create.jpg", caption: "Новый эпизод: запись OBS, игра и часть подставляются сами" },
+        { src: "assets/projects/walkthrough-studio/pc-ru-5-queue.jpg", caption: "Очередь на ночь" },
+      ],
+      en: [
+        { src: "assets/projects/walkthrough-studio/pc-en-1-episodes.jpg", caption: "Episodes, game series and overall stats" },
+        { src: "assets/projects/walkthrough-studio/pc-en-2-workspace.jpg", caption: "Workspace: video and edit stats on the left, Claude Code on the right" },
+        { src: "assets/projects/walkthrough-studio/pc-en-3-youtube.jpg", caption: "YouTube titles, description with chapters and tags" },
+        { src: "assets/projects/walkthrough-studio/pc-en-4-create.jpg", caption: "New episode: the OBS recording, game and part are filled in for you" },
+        { src: "assets/projects/walkthrough-studio/pc-en-5-queue.jpg", caption: "Night queue" },
+      ],
+    },
+    featured: true,
+    version: "1.0.10",
+    updated: "2026-12-17",
+    downloads: {
+      windows: { url: RELEASES + "walkthrough-studio-v1.0.10/WalkthroughStudio-Setup-1.0.10.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.10.exe" },
+    },
+    requirements: {
+      windows: {
+        ru: ["Windows 10 / 11 (64-bit)", "Подписка Claude с доступом к Claude Code", "Записи из OBS", "Остальное (ffmpeg, Python, Whisper) установщик поставит сам", "Права администратора не нужны"],
+        en: ["Windows 10 / 11 (64-bit)", "A Claude subscription with Claude Code access", "Recordings from OBS", "Everything else (ffmpeg, Python, Whisper) is installed for you", "No administrator rights required"],
+      },
+    },
+    changelog: [
+      {
+        version: "1.0.10",
+        date: "2026-12-17",
+        downloads: {
+          windows: { url: RELEASES + "walkthrough-studio-v1.0.10/WalkthroughStudio-Setup-1.0.10.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.10.exe" },
+        },
+        notes: {
+          ru: ["Первый релиз на сайте", "Монтаж записей OBS чатом Claude Code прямо в окне", "Тексты для YouTube, загрузка на канал и Shorts", "Очередь на ночь, автоподхват новых записей, место на диске", "Уведомления в Windows и ntfy, 7 языков, автообновление"],
+          en: ["First release on the site", "Edit OBS recordings with the Claude Code chat right in the window", "YouTube texts, channel upload and Shorts", "Night queue, new recording detection, disk space", "Windows and ntfy notifications, 7 languages, auto-update"],
+        },
+      },
+    ],
+  },
+  {
     id: "lumovibe",
     title: "LumoVibe",
     short: {
