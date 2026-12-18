@@ -1,0 +1,50 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14131c"/>
+      <stop offset="1" stop-color="#08080c"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0.67" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#966eff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#966eff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pink" cx="0.1" cy="0.9" r="0.45">
+      <stop offset="0" stop-color="#e25bcb" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e25bcb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="0.15" cy="0.1" r="0.4">
+      <stop offset="0" stop-color="#5b7cff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#5b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c0" gradientUnits="userSpaceOnUse" x1="860" y1="130" x2="949.84" y2="395.51"><stop offset="0" stop-color="#ff6868"/><stop offset="1" stop-color="#e83a5c"/></linearGradient>
+    <linearGradient id="c1" gradientUnits="userSpaceOnUse" x1="1059.19" y1="245" x2="874.17" y2="455.56"><stop offset="0" stop-color="#ffb648"/><stop offset="1" stop-color="#f78028"/></linearGradient>
+    <linearGradient id="c2" gradientUnits="userSpaceOnUse" x1="1059.19" y1="475" x2="784.33" y2="420.05"><stop offset="0" stop-color="#ffe660"/><stop offset="1" stop-color="#f0c428"/></linearGradient>
+    <linearGradient id="c3" gradientUnits="userSpaceOnUse" x1="860" y1="590" x2="770.16" y2="324.49"><stop offset="0" stop-color="#5cde96"/><stop offset="1" stop-color="#1eb478"/></linearGradient>
+    <linearGradient id="c4" gradientUnits="userSpaceOnUse" x1="660.81" y1="475" x2="845.83" y2="264.44"><stop offset="0" stop-color="#50aaff"/><stop offset="1" stop-color="#2c6ef0"/></linearGradient>
+    <linearGradient id="c5" gradientUnits="userSpaceOnUse" x1="660.81" y1="245" x2="935.67" y2="299.95"><stop offset="0" stop-color="#b670ff"/><stop offset="1" stop-color="#8246f0"/></linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#blue)"/>
+  <rect width="1280" height="720" fill="url(#pink)"/>
+  <rect width="1280" height="720" fill="url(#violet)"/>
+
+  <!-- faint things it opens, drifting like in the installer -->
+  <g fill="none" stroke="#fff" stroke-opacity="0.08" stroke-width="5" stroke-linejoin="round">
+    <g transform="translate(150 150) rotate(-10)"><rect width="190" height="140" rx="20"/><path d="M14 124l52-56 30 30 30-24 50 50z" fill="#fff" fill-opacity="0.08" stroke="none"/><circle cx="150" cy="40" r="12" fill="#fff" fill-opacity="0.08" stroke="none"/></g>
+    <g transform="translate(250 400) rotate(8)"><rect width="120" height="156" rx="16"/><path d="M26 40h66M26 64h50M26 88h66M26 112h40"/></g>
+    <g transform="translate(470 120) rotate(6)"><circle r="44" cx="44" cy="44"/><path d="M34 26v36l30-18z" fill="#fff" fill-opacity="0.08" stroke="none"/></g>
+    <g transform="translate(450 560)" stroke-linecap="round"><path d="M0 20v20M18 8v44M36 0v60M54 14v32M72 4v52M90 18v24"/></g>
+  </g>
+  <text x="96" y="640" fill="#fff" fill-opacity="0.07" font-family="Cascadia Mono, Consolas, monospace" font-size="34" font-weight="700">.jpg .mp4 .pdf .mkv .md .zip</text>
+
+  <!-- the lens -->
+  <path d="M860 130L1059.19 245L949.84 395.51z" fill="url(#c0)"/>
+  <path d="M1059.19 245L1059.19 475L874.17 455.56z" fill="url(#c1)"/>
+  <path d="M1059.19 475L860 590L784.33 420.05z" fill="url(#c2)"/>
+  <path d="M860 590L660.81 475L770.16 324.49z" fill="url(#c3)"/>
+  <path d="M660.81 475L660.81 245L845.83 264.44z" fill="url(#c4)"/>
+  <path d="M660.81 245L860 130L935.67 299.95z" fill="url(#c5)"/>
+  <circle cx="860" cy="360" r="70" fill="#0c0c12"/>
+  <ellipse cx="840" cy="333" rx="13" ry="11" fill="#fff" fill-opacity="0.8"/>
+</svg>

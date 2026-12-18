@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2c36"/>
+      <stop offset="1" stop-color="#0a0a0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.46">
+      <stop offset="0" stop-color="#966eff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#966eff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b0" gradientUnits="userSpaceOnUse" x1="50" y1="19" x2="62.11" y2="54.79"><stop offset="0" stop-color="#ff6868"/><stop offset="1" stop-color="#e83a5c"/></linearGradient>
+    <linearGradient id="b1" gradientUnits="userSpaceOnUse" x1="76.85" y1="34.5" x2="51.91" y2="62.88"><stop offset="0" stop-color="#ffb648"/><stop offset="1" stop-color="#f78028"/></linearGradient>
+    <linearGradient id="b2" gradientUnits="userSpaceOnUse" x1="76.85" y1="65.5" x2="39.8" y2="58.09"><stop offset="0" stop-color="#ffe660"/><stop offset="1" stop-color="#f0c428"/></linearGradient>
+    <linearGradient id="b3" gradientUnits="userSpaceOnUse" x1="50" y1="81" x2="37.89" y2="45.21"><stop offset="0" stop-color="#5cde96"/><stop offset="1" stop-color="#1eb478"/></linearGradient>
+    <linearGradient id="b4" gradientUnits="userSpaceOnUse" x1="23.15" y1="65.5" x2="48.09" y2="37.12"><stop offset="0" stop-color="#50aaff"/><stop offset="1" stop-color="#2c6ef0"/></linearGradient>
+    <linearGradient id="b5" gradientUnits="userSpaceOnUse" x1="23.15" y1="34.5" x2="60.2" y2="41.91"><stop offset="0" stop-color="#b670ff"/><stop offset="1" stop-color="#8246f0"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="94" height="94" rx="22" fill="url(#tile)"/>
+  <rect x="3" y="3" width="94" height="94" rx="22" fill="url(#glow)"/>
+  <path d="M50 19L76.85 34.5L62.11 54.79z" fill="url(#b0)"/>
+  <path d="M76.85 34.5L76.85 65.5L51.91 62.88z" fill="url(#b1)"/>
+  <path d="M76.85 65.5L50 81L39.8 58.09z" fill="url(#b2)"/>
+  <path d="M50 81L23.15 65.5L37.89 45.21z" fill="url(#b3)"/>
+  <path d="M23.15 65.5L23.15 34.5L48.09 37.12z" fill="url(#b4)"/>
+  <path d="M23.15 34.5L50 19L60.2 41.91z" fill="url(#b5)"/>
+  <circle cx="50" cy="50" r="9.5" fill="#0c0c12"/>
+  <ellipse cx="47.2" cy="46.3" rx="1.8" ry="1.5" fill="#fff" fill-opacity="0.8"/>
+</svg>

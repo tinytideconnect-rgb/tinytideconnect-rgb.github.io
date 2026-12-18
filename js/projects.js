@@ -60,6 +60,76 @@ const RELEASES = "https://github.com/tinytideconnect-rgb/tinytideconnect-rgb.git
 
 window.PROJECTS = [
   {
+    id: "open-it",
+    title: "Open it",
+    short: {
+      ru: "Быстрый просмотрщик почти любых файлов: откройте один — и листайте колёсиком всю папку. Фото, видео, музыка, PDF, документы, код.",
+      en: "A fast viewer for almost any file: open one and scroll through the whole folder. Photos, video, music, PDF, documents, code.",
+    },
+    description: {
+      ru:
+        "Open it — быстрый просмотрщик для Windows, который открывает почти всё. Откройте один файл и крутите колёсико мыши: программа листает всю папку, не нужно выбирать файлы заранее. Окно появляется меньше чем за полсекунды, а если программа уже открыта, новый файл открывается в ней мгновенно.\n\n" +
+        "Фото открываются почти сразу даже на 50 мегапикселей: сначала картинка декодируется под размер экрана, а при приближении подгружается полное разрешение. Плавный зум к курсору, поворот с сохранением в файл, GIF и анимированные WebP, HEIC, RAW с камер, а AVIF, PSD и другие редкие форматы — через ffmpeg.\n\n" +
+        "Видео и музыка играют через движок mpv: декодирование на видеокарте, почти любые кодеки, субтитры .srt подхватываются сами, скорость, покадровая перемотка, а длинные фильмы продолжаются с места, где вы остановились.\n\n" +
+        "PDF листаются страницами, Word, Excel и RTF показываются встроенными просмотрщиками Windows, код подсвечивается, Markdown выглядит как оформленная страница, шрифты — как образец, а внутри zip-архивов можно листать картинки без распаковки. Сетка миниатюр, слайд-шоу и плавающие «стеклянные» панели, которые прячутся, когда не нужны.\n\n" +
+        "Установщик на 11 языках сам добавит программу в меню «Открыть с помощью» — права администратора не нужны.",
+      en:
+        "Open it is a fast Windows viewer that opens almost anything. Open one file and turn the mouse wheel: the app flips through the whole folder, no need to pick files first. The window shows up in under half a second, and if the app is already open, a new file opens in it instantly.\n\n" +
+        "Photos open almost immediately, even at 50 megapixels: the picture is decoded to screen size first, and full resolution loads when you zoom in. Smooth zoom to the cursor, rotation saved into the file, GIFs and animated WebP, HEIC, camera RAW, and AVIF, PSD and other rare formats through ffmpeg.\n\n" +
+        "Video and music play through the mpv engine: GPU decoding, nearly any codec, .srt subtitles picked up automatically, playback speed, frame stepping, and long movies resume where you left off.\n\n" +
+        "PDFs scroll page by page, Word, Excel and RTF are shown with Windows' built-in previewers, code is syntax-highlighted, Markdown looks like a formatted page, fonts get a specimen sheet, and you can flip through pictures inside zip archives without unpacking. Thumbnail grid, slideshow and floating glass panels that hide when you don't need them.\n\n" +
+        "The installer speaks 11 languages and adds the app to “Open with” for you — no administrator rights needed.",
+    },
+    category: { ru: "Утилита", en: "Utility" },
+    tags: { ru: ["Просмотрщик", "Фото", "Видео", "PDF", "Быстро"], en: ["Viewer", "Photos", "Video", "PDF", "Fast"] },
+    colors: ["#14131c", "#966eff"],
+    icon: "assets/projects/open-it/icon.svg",
+    cover: "assets/projects/open-it/cover.svg",
+    screenshots: {
+      ru: [
+        { src: "assets/projects/open-it/pc-1-photo.jpg", caption: "Фото: откройте одно и листайте колёсиком всю папку" },
+        { src: "assets/projects/open-it/pc-2-video.jpg", caption: "Видео через mpv: декодирование на видеокарте, субтитры, скорость" },
+        { src: "assets/projects/open-it/pc-3-grid.jpg", caption: "Сетка миниатюр всей папки (клавиша G)" },
+        { src: "assets/projects/open-it/pc-4-markdown.jpg", caption: "Markdown показывается как оформленная страница" },
+        { src: "assets/projects/open-it/pc-5-code.jpg", caption: "Код с подсветкой синтаксиса" },
+        { src: "assets/projects/open-it/setup-ru.png", caption: "Установщик на 11 языках" },
+      ],
+      en: [
+        { src: "assets/projects/open-it/pc-1-photo.jpg", caption: "Photos: open one and scroll through the whole folder" },
+        { src: "assets/projects/open-it/pc-2-video.jpg", caption: "Video through mpv: GPU decoding, subtitles, speed" },
+        { src: "assets/projects/open-it/pc-3-grid.jpg", caption: "Thumbnail grid of the whole folder (G key)" },
+        { src: "assets/projects/open-it/pc-4-markdown.jpg", caption: "Markdown shown as a formatted page" },
+        { src: "assets/projects/open-it/pc-5-code.jpg", caption: "Code with syntax highlighting" },
+        { src: "assets/projects/open-it/setup-en.png", caption: "The installer speaks 11 languages" },
+      ],
+    },
+    featured: true,
+    version: "2.0.0",
+    updated: "2026-12-18",
+    downloads: {
+      windows: { url: RELEASES + "open-it-v2.0.0/OpenIt-Setup-2.0.0.exe", size: "47 МБ", file: "OpenIt-Setup-2.0.0.exe" },
+    },
+    requirements: {
+      windows: {
+        ru: ["Windows 10 / 11 (64-bit)", "Всё нужное уже внутри, включая видеодвижок mpv", "Права администратора не нужны (только для необязательного «Быстрого запуска»)", "Необязательно: ffmpeg в PATH для AVIF, PSD и других редких форматов"],
+        en: ["Windows 10 / 11 (64-bit)", "Everything is bundled, including the mpv video engine", "No administrator rights needed (only for the optional “Faster startup”)", "Optional: ffmpeg on PATH for AVIF, PSD and other rare formats"],
+      },
+    },
+    changelog: [
+      {
+        version: "2.0.0",
+        date: "2026-12-18",
+        downloads: {
+          windows: { url: RELEASES + "open-it-v2.0.0/OpenIt-Setup-2.0.0.exe", size: "47 МБ", file: "OpenIt-Setup-2.0.0.exe" },
+        },
+        notes: {
+          ru: ["Первый релиз на сайте", "Фото, видео, музыка, PDF, документы Office, код, Markdown, шрифты и zip-архивы", "Видео через mpv: видеокарта, субтитры, скорость, продолжение с места остановки", "Сетка миниатюр, слайд-шоу, поворот с сохранением в файл", "Мгновенное открытие в уже запущенном окне", "Анимированный установщик на 11 языках"],
+          en: ["First release on the site", "Photos, video, music, PDF, Office documents, code, Markdown, fonts and zip archives", "Video through mpv: GPU decoding, subtitles, speed, resume where you left off", "Thumbnail grid, slideshow, rotation saved into the file", "Instant open in the already running window", "Animated installer in 11 languages"],
+        },
+      },
+    ],
+  },
+  {
     id: "walkthrough-studio",
     title: "Walkthrough Studio",
     short: {
