@@ -211,22 +211,22 @@ window.PROJECTS = [
   },
   {
     id: "lumovibe",
-    title: "LumoVibe",
+    title: "Vibe Sound",
     short: {
       ru: "Бесплатный музыкальный плеер: найдите трек — он заиграет через пару секунд. «Моя волна», тексты, офлайн.",
       en: "A free music player: find a track and it plays in a couple of seconds. My Wave, lyrics, offline.",
     },
     description: {
       ru:
-        "LumoVibe — бесплатный музыкальный плеер для телефона и компьютера. Найдите трек по названию или вставьте ссылку — из YouTube, YouTube Music, Spotify и других сервисов: музыка заиграет через пару секунд. Понравившееся одним нажатием скачивается и потом играет без интернета, а если связь пропала посреди потока, плеер сам включит похожие скачанные треки.\n\n" +
+        "Vibe Sound — бесплатный музыкальный плеер для телефона и компьютера. Найдите трек по названию или вставьте ссылку — из YouTube, YouTube Music, Spotify и других сервисов: музыка заиграет через пару секунд. Понравившееся одним нажатием скачивается и потом играет без интернета, а если связь пропала посреди потока, плеер сам включит похожие скачанные треки.\n\n" +
         "«Моя волна» под настроение, «Микс дня» и подборки по вашим вкусам, радио по любому треку, страницы исполнителей, тексты песен, импорт плейлистов из Spotify. Дизлайк убирает трек из подборок.\n\n" +
         "Звук: 10-полосный эквалайзер с пресетами и своими настройками, выравнивание громкости, плавные переходы без пауз, скорость и тон. Волны вокруг обложки чувствуют всю песню — тихий куплет, дроп, голос и удары, а в стиле «Инструменты» каждая линия следит за своим инструментом. Есть будильник с музыкой, таймер сна и режим «В машине».\n\n" +
-        "Библиотека, плейлисты и лайки синхронизируются между телефоном и ПК через ваш аккаунт Google, а начатый трек можно продолжить на другом устройстве с того же места. Поделитесь треком ссылкой или QR-кодом — у кого стоит LumoVibe, она откроется прямо в приложении. Интерфейс на русском и английском.",
+        "Библиотека, плейлисты и лайки синхронизируются между телефоном и ПК через ваш аккаунт Google, а начатый трек можно продолжить на другом устройстве с того же места. Поделитесь треком ссылкой или QR-кодом — у кого стоит Vibe Sound, она откроется прямо в приложении. Интерфейс на русском и английском.",
       en:
-        "LumoVibe is a free music player for your phone and PC. Search for a track by name or paste a link — from YouTube, YouTube Music, Spotify and other services: the music starts in a couple of seconds. Anything you like downloads with one tap and then plays offline, and if the connection drops mid-stream, the player switches to similar downloaded tracks.\n\n" +
+        "Vibe Sound is a free music player for your phone and PC. Search for a track by name or paste a link — from YouTube, YouTube Music, Spotify and other services: the music starts in a couple of seconds. Anything you like downloads with one tap and then plays offline, and if the connection drops mid-stream, the player switches to similar downloaded tracks.\n\n" +
         "My Wave for every mood, a Daily Mix and picks for your taste, radio from any track, artist pages, lyrics, Spotify playlist import. A dislike keeps a track out of your mixes.\n\n" +
         "Sound: a 10-band equalizer with presets and your own custom curves, volume normalization, gapless playback and crossfade, speed and pitch. The waves around the cover follow the whole song — quiet verses, drops, vocals and hits — and in the Instruments style each line follows its own instrument. There's also a music alarm, a sleep timer and a car mode.\n\n" +
-        "Your library, playlists and likes sync between phone and PC with your Google account, and a track you started can be continued on another device from the same spot. Share a track with a link or QR code — if the other person has LumoVibe, it opens right in the app. Interface in English and Russian.",
+        "Your library, playlists and likes sync between phone and PC with your Google account, and a track you started can be continued on another device from the same spot. Share a track with a link or QR code — if the other person has Vibe Sound, it opens right in the app. Interface in English and Russian.",
     },
     category: { ru: "Музыка", en: "Music" },
     tags: { ru: ["Плеер", "Офлайн", "Плейлисты", "Тексты песен", "Моя волна"], en: ["Player", "Offline", "Playlists", "Lyrics", "My Wave"] },
@@ -264,19 +264,19 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.1.0",
-    updated: "2026-11-24",
+    version: "1.1.1",
+    updated: "2026-12-21",
     downloads: {
-      windows: { url: RELEASES + "lumovibe-v1.1.0/LumoVibe-Setup-1.1.0.exe", size: "91 МБ", file: "LumoVibe-Setup-1.1.0.exe" },
-      android: { url: RELEASES + "lumovibe-v1.1.0/LumoVibe.apk", size: "68 МБ", file: "LumoVibe.apk" },
+      windows: { url: RELEASES + "vibesound-v1.1.1/VibeSound-Setup-1.1.1.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.1.exe" },
+      android: { url: RELEASES + "vibesound-v1.1.1/VibeSound.apk", size: "68 МБ", file: "VibeSound.apk" },
     },
     extraFiles: [
       {
         platform: "android",
         label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
-        url: RELEASES + "lumovibe-v1.1.0/LumoVibe-old-32bit-phones.apk",
+        url: RELEASES + "vibesound-v1.1.1/VibeSound-old-32bit-phones.apk",
         size: "62 МБ",
-        file: "LumoVibe-old-32bit-phones.apk",
+        file: "VibeSound-old-32bit-phones.apk",
       },
     ],
     requirements: {
@@ -298,6 +298,65 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.1.1",
+        date: "2026-12-21",
+        downloads: {
+          windows: { url: RELEASES + "vibesound-v1.1.1/VibeSound-Setup-1.1.1.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.1.exe" },
+          android: { url: RELEASES + "vibesound-v1.1.1/VibeSound.apk", size: "68 МБ", file: "VibeSound.apk" },
+        },
+        extraFiles: [
+          {
+            platform: "android",
+            label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
+            url: RELEASES + "vibesound-v1.1.1/VibeSound-old-32bit-phones.apk",
+            size: "62 МБ",
+            file: "VibeSound-old-32bit-phones.apk",
+          },
+        ],
+        notes: {
+          ru: [
+            { title: "Новое имя", items: ["LumoVibe теперь называется Vibe Sound: новое имя и новая иконка", "Библиотека, плейлисты и настройки остаются на месте"] },
+            {
+              title: "Исправлено",
+              items: [
+                "Приложение больше не закрывается само при поиске и переключении треков",
+                "«Source error» на новых телефонах: yt-dlp теперь обновляется сам, и музыка снова играет",
+              ],
+            },
+            {
+              title: "Новое",
+              items: [
+                "Автообновления: приложение само предложит новую версию (Windows и Android)",
+                "Голосовой поиск (Android)",
+                "История прослушиваний: Музыка → История",
+                "Новый установщик для Windows",
+                "После сбоя можно скопировать отчёт об ошибке; журнал ошибок — в Настройки → О приложении",
+              ],
+            },
+          ],
+          en: [
+            { title: "New name", items: ["LumoVibe is now Vibe Sound: a new name and a new icon", "Your library, playlists and settings stay where they are"] },
+            {
+              title: "Fixed",
+              items: [
+                "The app no longer closes by itself while searching or switching tracks",
+                "\"Source error\" on new phones: yt-dlp now updates itself, so music plays again",
+              ],
+            },
+            {
+              title: "New",
+              items: [
+                "Automatic updates: the app offers new versions by itself (Windows and Android)",
+                "Voice search (Android)",
+                "Listening history: Music → History",
+                "A new Windows installer",
+                "After a crash you can copy an error report; the error log is in Settings → About",
+              ],
+            },
+          ],
+        },
+      },
       {
         version: "1.1.0",
         date: "2026-11-24",
