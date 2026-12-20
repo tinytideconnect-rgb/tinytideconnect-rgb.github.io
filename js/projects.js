@@ -562,12 +562,14 @@ window.PROJECTS = [
         "SYFL (Send Your Files Locally) передаёт файлы, папки и текст между компьютером и телефоном напрямую — без интернета, облаков и регистрации. Достаточно, чтобы устройства были в одной сети или соединены кабелем.\n\n" +
         "Три канала связи, выбираются автоматически: Wi-Fi / точка доступа телефона, USB-модем и USB-туннель через adb (самый быстрый и стабильный). Устройства находят друг друга сами, а если нет — можно подключиться по QR-коду или ввести адрес вручную.\n\n" +
         "На Windows файлы можно просто перетащить в окно. Есть мастер настройки файрвола и типа сети, пошаговые инструкции по включению отладки по USB, а нужные инструменты adb приложение скачает само.\n\n" +
-        "Три стиля интерфейса на выбор: «Карточки», «Карта связи» и «Терминал».",
+        "На Android SYFL есть в меню «Поделиться»: фото, видео, файлы, ссылки и текст отправляются на ПК из любого приложения.\n\n" +
+        "Три стиля интерфейса на выбор: «Карточки», «Карта связи» и «Терминал». 11 языков: английский, русский, украинский, нидерландский, немецкий, испанский, французский, итальянский, португальский, польский и турецкий.",
       en:
         "SYFL (Send Your Files Locally) sends files, folders and text between your computer and phone directly — no internet, no cloud, no sign-up. The devices just need to be on the same network or connected with a cable.\n\n" +
         "Three connection channels, chosen automatically: Wi-Fi / phone hotspot, USB tethering and a USB tunnel via adb (the fastest and most stable). Devices find each other on their own; if not, connect with a QR code or enter the address manually.\n\n" +
         "On Windows you can simply drag files into the window. There's a firewall and network-type setup wizard, step-by-step USB debugging instructions, and the app downloads the adb tools it needs by itself.\n\n" +
-        "Three interface styles to choose from: “Cards”, “Link map” and “Terminal”.",
+        "On Android, SYFL is in the Share menu: send photos, videos, files, links and text to your PC from any app.\n\n" +
+        "Three interface styles to choose from: “Cards”, “Link map” and “Terminal”. 11 languages: English, Russian, Ukrainian, Dutch, German, Spanish, French, Italian, Portuguese, Polish and Turkish.",
     },
     category: { ru: "Утилита", en: "Utility" },
     tags: { ru: ["Передача файлов", "Без интернета", "Wi-Fi", "USB"], en: ["File transfer", "Offline", "Wi-Fi", "USB"] },
@@ -586,16 +588,16 @@ window.PROJECTS = [
       { src: "assets/projects/syfl/phone-4-terminal.jpg", caption: { ru: "Android: стиль «Терминал»", en: "Android: “Terminal” style" }, phone: true },
     ],
     featured: true,
-    version: "1.0.0",
-    updated: "2026-11-18",
+    version: "1.1.0",
+    updated: "2026-12-21",
     downloads: {
-      windows: { url: RELEASES + "syfl-v1.0.0/SYFL-Setup-1.0.0.exe", size: "12 МБ", file: "SYFL-Setup-1.0.0.exe" },
-      android: { url: RELEASES + "syfl-v1.0.0/SYFL-android.apk", size: "66 МБ", file: "SYFL-android.apk" },
+      windows: { url: RELEASES + "syfl-v1.1.0/SYFL-Setup-1.1.0.exe", size: "13 МБ", file: "SYFL-Setup-1.1.0.exe" },
+      android: { url: RELEASES + "syfl-v1.1.0/SYFL-android.apk", size: "68 МБ", file: "SYFL-android.apk" },
     },
     requirements: {
       windows: {
-        ru: ["Windows 10 / 11 (64-bit)", "Установщик может сразу разрешить SYFL в брандмауэре", "Для USB-туннеля — включённая отладка по USB на телефоне"],
-        en: ["Windows 10 / 11 (64-bit)", "The installer can allow SYFL through the firewall right away", "For the USB tunnel — USB debugging enabled on the phone"],
+        ru: ["Windows 10 / 11 (64-bit)", "Права администратора не нужны; брандмауэр установщик может настроить сразу", "Для USB-туннеля — включённая отладка по USB на телефоне"],
+        en: ["Windows 10 / 11 (64-bit)", "No admin rights needed; the installer can set up the firewall right away", "For the USB tunnel — USB debugging enabled on the phone"],
       },
       android: {
         ru: ["Android 7.0 и выше", "Доступ ко всем файлам — для отправки папок", "Камера — для сканирования QR-кода (необязательно)"],
@@ -603,6 +605,18 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.1.0",
+        date: "2026-12-21",
+        downloads: {
+          windows: { url: RELEASES + "syfl-v1.1.0/SYFL-Setup-1.1.0.exe", size: "13 МБ", file: "SYFL-Setup-1.1.0.exe" },
+          android: { url: RELEASES + "syfl-v1.1.0/SYFL-android.apk", size: "68 МБ", file: "SYFL-android.apk" },
+        },
+        notes: {
+          ru: ["«Поделиться» → SYFL на Android: отправка из любого приложения", "11 языков интерфейса (Настройки → Язык)", "Новый установщик для Windows: один файл, без прав администратора"],
+          en: ["Share → SYFL on Android: send from any app", "11 interface languages (Settings → Language)", "A new Windows installer: a single file, no admin rights needed"],
+        },
+      },
       {
         version: "1.0.0",
         date: "2026-11-18",
