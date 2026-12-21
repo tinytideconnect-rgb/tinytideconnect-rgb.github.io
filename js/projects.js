@@ -497,46 +497,66 @@ window.PROJECTS = [
   },
   {
     id: "project-manager",
-    title: { ru: "Менеджер проектов", en: "Project Manager" },
+    title: "Claude Workspace",
     short: {
-      ru: "Все проекты для Claude Code в одном окне — запуск в терминале одним кликом.",
-      en: "All your Claude Code projects in one window — launch in a terminal with one click.",
+      ru: "Рабочее место для вайб-кодинга: файлы, Claude Code, терминал и Godot в одном окне — со всеми вашими проектами.",
+      en: "A workspace for vibe coding: files, Claude Code, a terminal and Godot in one window — with all your projects.",
     },
     description: {
       ru:
-        "Менеджер проектов собирает все ваши папки с проектами в одном окне и запускает в них Claude Code одним кликом (или двойным щелчком по карточке). Новое окно терминала откроется сразу в нужной папке — Windows Terminal, если он установлен, иначе обычная консоль.\n\n" +
-        "Для каждого проекта можно задать свою команду: «claude», «claude --continue», «claude --resume» или любую другую.\n\n" +
-        "Тип проекта определяется автоматически по содержимому папки: сайт, Godot, приложение, мобильное, бот / AI, скрипт, библиотека. Проекты группируются по типу, сортируются по алфавиту или по последнему запуску, есть быстрый поиск (Ctrl+F). Обложку проект подхватит сам из icon.png или logo.png в папке — или выберите любую картинку.\n\n" +
-        "Тёмный интерфейс, без интернета и аккаунтов: список проектов хранится локально, рядом с программой.",
+        "Claude Workspace — новая версия «Менеджера проектов». Теперь это целое рабочее место: слева — файлы и инструменты, в центре — редактор и терминал, справа — Claude Code прямо в окне. Всё в одном окне, без переключений.\n\n" +
+        "Начинается всё с лаунчера: поиск, «Продолжить» для последнего проекта и карточки с иконками. Enter — открыть, Shift+Enter — открыть и сразу запустить Claude, Ctrl+1…9 — сразу в нужный проект.\n\n" +
+        "Слева девять инструментов: файлы с git-статусами, карта проекта (точки-шаги: наведение — название, клик — что делает шаг и кнопка «Claude, сделай этот шаг»), поиск по всему проекту, git с диффами и коммитом, запуск команд (npm, Python, .bat, игра в Godot по F5), браузер с превью localhost, Godot со сценами, библиотека промптов и заметки.\n\n" +
+        "Для Godot-проектов редактор открывается сам. У проекта может быть несколько категорий, иконка подбирается из папки, её можно обрезать прямо в окне.\n\n" +
+        "Горячие клавиши для всего (Ctrl+K — палитра команд), 11 языков интерфейса, анимированный установщик. Без аккаунтов и интернета: список проектов хранится локально.",
       en:
-        "Project Manager keeps all your project folders in one window and launches Claude Code in any of them with a single click (or a double-click on the card). A new terminal window opens right in the project folder — Windows Terminal if it's installed, otherwise the classic console.\n\n" +
-        "Each project can have its own command: “claude”, “claude --continue”, “claude --resume” or anything else.\n\n" +
-        "The project type is detected automatically from the folder contents: website, Godot, app, mobile, bot / AI, script, library. Projects are grouped by type, sorted alphabetically or by last launch, and there's quick search (Ctrl+F). A cover is picked up from icon.png or logo.png in the folder — or choose any image.\n\n" +
-        "Dark interface, no internet and no accounts: your project list is stored locally, next to the app.",
+        "Claude Workspace is the new version of Project Manager. It's now a whole workspace: files and tools on the left, an editor and terminal in the middle, and Claude Code right in the window on the right. Everything in one window, no switching.\n\n" +
+        "It starts with a launcher: search, “Continue” for your last project and cards with icons. Enter opens a project, Shift+Enter opens it and starts Claude, Ctrl+1…9 jumps straight in.\n\n" +
+        "Nine tools on the left: files with git status, a project map (steps as dots: hover for the name, click for what the step does and a “Claude, do this step” button), project-wide search, git with diffs and commit, run commands (npm, Python, .bat, run a Godot game with F5), a browser with localhost preview, Godot with scenes, a prompt library and notes.\n\n" +
+        "Godot projects open the editor automatically. A project can have several categories, and its icon is picked up from the folder — crop it right in the window.\n\n" +
+        "Keyboard shortcuts for everything (Ctrl+K opens the command palette), 11 interface languages, an animated installer. No accounts, no internet: your project list stays on your PC.",
     },
     category: { ru: "Для разработчиков", en: "Developer tools" },
-    tags: { ru: ["Claude Code", "Терминал", "Проекты"], en: ["Claude Code", "Terminal", "Projects"] },
+    tags: { ru: ["Claude Code", "Вайб-кодинг", "Godot", "Терминал", "Проекты"], en: ["Claude Code", "Vibe coding", "Godot", "Terminal", "Projects"] },
     colors: ["#14102a", "#7c5cff"],
-    icon: "assets/projects/project-manager/icon.svg",
-    cover: "assets/projects/project-manager/cover.svg",
-    screenshots: [
-      { src: "assets/projects/project-manager/screen-1.png", caption: { ru: "Все проекты, сгруппированные по типу", en: "All projects, grouped by type" } },
-      { src: "assets/projects/project-manager/screen-2.png", caption: { ru: "Добавление нового проекта", en: "Adding a new project" } },
-      { src: "assets/projects/project-manager/screen-3.png", caption: { ru: "Редактирование: обложка, тип, папка и команда запуска", en: "Editing: cover, type, folder and launch command" } },
-    ],
+    icon: "assets/projects/project-manager/icon.png",
+    cover: "assets/projects/project-manager/cover.png",
+    screenshots: {
+      ru: [
+        { src: "assets/projects/project-manager/pc-ru-1-launcher.jpg", caption: "Лаунчер: поиск, «Продолжить» и все проекты" },
+        { src: "assets/projects/project-manager/pc-ru-2-map.jpg", caption: "Рабочее место: карта проекта слева, Claude справа" },
+        { src: "assets/projects/project-manager/setup-ru.png", caption: "Установщик на 11 языках" },
+      ],
+      en: [
+        { src: "assets/projects/project-manager/pc-en-1-launcher.jpg", caption: "Launcher: search, “Continue” and all your projects" },
+        { src: "assets/projects/project-manager/pc-en-2-map.jpg", caption: "Workspace: project map on the left, Claude on the right" },
+        { src: "assets/projects/project-manager/setup-ru.png", caption: "The installer speaks 11 languages" },
+      ],
+    },
     featured: true,
-    version: "1.0.0",
-    updated: "2026-11-18",
+    version: "2.0.0",
+    updated: "2026-12-21",
     downloads: {
-      windows: { url: RELEASES + "project-manager-v1.0.0/ProjectManager-Setup-1.0.0.exe", size: "15 МБ", file: "ProjectManager-Setup-1.0.0.exe" },
+      windows: { url: RELEASES + "claude-workspace-v2.0.0/ClaudeWorkspace-Setup-2.0.0.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.0.exe" },
     },
     requirements: {
       windows: {
-        ru: ["Windows 10 / 11 (64-bit)", "Установленный Claude Code (или другая команда для запуска)", "Права администратора не нужны"],
-        en: ["Windows 10 / 11 (64-bit)", "Claude Code installed (or any other launch command)", "No administrator rights required"],
+        ru: ["Windows 10 / 11 (64-bit)", "Microsoft Edge (уже есть в Windows)", "Установленный Claude Code", "Необязательно: Godot, git, VS Code", "Права администратора не нужны"],
+        en: ["Windows 10 / 11 (64-bit)", "Microsoft Edge (built into Windows)", "Claude Code installed", "Optional: Godot, git, VS Code", "No administrator rights required"],
       },
     },
     changelog: [
+      {
+        version: "2.0.0",
+        date: "2026-12-21",
+        downloads: {
+          windows: { url: RELEASES + "claude-workspace-v2.0.0/ClaudeWorkspace-Setup-2.0.0.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.0.exe" },
+        },
+        notes: {
+          ru: ["Новое имя и иконка: Claude Workspace", "Всё в одном окне: файлы, редактор, терминал и Claude Code", "Лаунчер проектов вместо постоянного списка", "Девять инструментов слева: карта проекта, поиск, git, запуск, браузер, Godot, промпты, заметки", "Godot открывается сам для Godot-проектов", "Несколько категорий у проекта, автопоиск и обрезка иконки", "11 языков, горячие клавиши, новый установщик"],
+          en: ["New name and icon: Claude Workspace", "Everything in one window: files, editor, terminal and Claude Code", "A project launcher instead of a permanent list", "Nine tools on the left: project map, search, git, run, browser, Godot, prompts, notes", "Godot opens automatically for Godot projects", "Several categories per project, automatic icon search and cropping", "11 languages, keyboard shortcuts, a new installer"],
+        },
+      },
       {
         version: "1.0.0",
         date: "2026-11-18",
