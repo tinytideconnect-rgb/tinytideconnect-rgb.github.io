@@ -266,6 +266,7 @@ window.PROJECTS = [
     featured: true,
     version: "1.1.1",
     updated: "2026-12-21",
+    released: "2026-12-21T00:37",
     downloads: {
       windows: { url: RELEASES + "vibesound-v1.1.1/VibeSound-Setup-1.1.1.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.1.exe" },
       android: { url: RELEASES + "vibesound-v1.1.1/VibeSound.apk", size: "68 МБ", file: "VibeSound.apk" },
@@ -536,6 +537,7 @@ window.PROJECTS = [
     featured: true,
     version: "2.0.0",
     updated: "2026-12-21",
+    released: "2026-12-21T21:53",
     downloads: {
       windows: { url: RELEASES + "claude-workspace-v2.0.0/ClaudeWorkspace-Setup-2.0.0.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.0.exe" },
     },
@@ -610,6 +612,7 @@ window.PROJECTS = [
     featured: true,
     version: "1.1.0",
     updated: "2026-12-21",
+    released: "2026-12-21T01:08",
     downloads: {
       windows: { url: RELEASES + "syfl-v1.1.0/SYFL-Setup-1.1.0.exe", size: "13 МБ", file: "SYFL-Setup-1.1.0.exe" },
       android: { url: RELEASES + "syfl-v1.1.0/SYFL-android.apk", size: "68 МБ", file: "SYFL-android.apk" },

@@ -50,7 +50,8 @@
   }
 
   const platformsOf = (p) => Object.keys(p.downloads || {}).filter((k) => PLATFORMS[k]);
-  const byDate = (a, b) => (b.updated || "").localeCompare(a.updated || "");
+  // Новее — выше. Если в один день вышло несколько релизов, порядок решает время из released.
+  const byDate = (a, b) => (b.released || b.updated || "").localeCompare(a.released || a.updated || "");
   const projectUrl = (p) => `#/project/${encodeURIComponent(p.id)}`;
   const name = (p) => L(p.title);
   const category = (p) => L(p.category) || t("project");
