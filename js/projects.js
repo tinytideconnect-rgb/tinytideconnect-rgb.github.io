@@ -142,13 +142,13 @@ window.PROJECTS = [
         "Слева — плеер, статистика монтажа (сколько вырезано, где таймлапс, на сколько короче) и этапы с оценкой времени до готового. Справа — чат Claude Code прямо в окне: можно попросить правки, и программа сохранит каждую версию видео.\n\n" +
         "Видео из нескольких файлов (30-1, 30-2…), свои материалы — картинки, музыку, вставки. Для YouTube — три варианта названия, описание с главами и теги, загрузка на канал одной кнопкой, вертикальные Shorts из лучших моментов.\n\n" +
         "Очередь на ночь: отметьте эпизоды, выберите время — к утру всё смонтировано. Программа сама замечает новые записи OBS, следит за местом на диске и присылает уведомления в Windows и на телефон (ntfy).\n\n" +
-        "Установщик сам поставит всё нужное: ffmpeg, Python, распознавание речи Whisper и скилл монтажа. Интерфейс на 7 языках.",
+        "Установщик сам поставит всё нужное: ffmpeg, Python, распознавание речи Whisper и скилл монтажа. Программа работает в своём окне, обновляется одной кнопкой и следит за памятью: если её не хватает, монтаж остановится сам, а не подвесит компьютер. Интерфейс на 7 языках.",
       en:
         "Walkthrough Studio turns a long OBS walkthrough recording into a finished YouTube video. Pick a recording and Claude Code edits it with the walkthrough-edit skill: it cuts pauses and loading screens, speeds quiet gameplay up as a timelapse, adds a “GAME / PART N” title and end card, and makes thumbnails from real frames.\n\n" +
         "On the left: the player, edit stats (how much was cut, where the timelapse is, how much shorter) and the steps with an estimate of the time left. On the right: the Claude Code chat right in the window — ask for changes and the app keeps every version of the video.\n\n" +
         "Videos made of several files (30-1, 30-2…), your own materials — images, music, inserts. For YouTube: three title options, a description with chapters and tags, one-click upload to your channel, vertical Shorts from the best moments.\n\n" +
         "Night queue: tick the episodes, pick a time — everything is edited by morning. The app notices new OBS recordings, watches your disk space and sends notifications to Windows and your phone (ntfy).\n\n" +
-        "The installer sets up everything it needs: ffmpeg, Python, Whisper speech recognition and the editing skill. The interface comes in 7 languages.",
+        "The installer sets up everything it needs: ffmpeg, Python, Whisper speech recognition and the editing skill. The app runs in its own window, updates with one click and watches memory: if it runs low, editing stops by itself instead of freezing the PC. The interface comes in 7 languages.",
     },
     category: { ru: "Видео", en: "Video" },
     tags: { ru: ["Claude Code", "OBS", "Монтаж", "YouTube", "Прохождения"], en: ["Claude Code", "OBS", "Video editing", "YouTube", "Walkthroughs"] },
@@ -173,10 +173,11 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.0.13",
-    updated: "2026-12-17",
+    version: "1.0.14",
+    updated: "2026-12-23",
+    released: "2026-12-23T23:10",
     downloads: {
-      windows: { url: RELEASES + "walkthrough-studio-v1.0.13/WalkthroughStudio-Setup-1.0.13.exe", size: "10 МБ", file: "WalkthroughStudio-Setup-1.0.13.exe" },
+      windows: { url: RELEASES + "walkthrough-studio-v1.0.14/WalkthroughStudio-Setup-1.0.14.exe", size: "11 МБ", file: "WalkthroughStudio-Setup-1.0.14.exe" },
     },
     requirements: {
       windows: {
@@ -185,6 +186,17 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.0.14",
+        date: "2026-12-23",
+        downloads: {
+          windows: { url: RELEASES + "walkthrough-studio-v1.0.14/WalkthroughStudio-Setup-1.0.14.exe", size: "11 МБ", file: "WalkthroughStudio-Setup-1.0.14.exe" },
+        },
+        notes: {
+          ru: ["Исправлены зависания компьютера при монтаже длинных записей: память расходуется в десятки раз меньше", "Защита памяти: если её не хватает, монтаж останавливается сам и потом продолжается с того же места", "Своё окно программы вместо окна Microsoft Edge", "Обновление в одну кнопку: скачивается, проверяется и ставится само", "Предупреждение о нехватке памяти; программа меньше нагружает компьютер в фоне"],
+          en: ["Fixed PC freezes when editing long recordings: dozens of times less memory used", "Memory guard: if memory runs low, editing stops by itself and later continues from the same point", "Its own app window instead of a Microsoft Edge window", "One-click updates: downloaded, verified and installed automatically", "Low-memory warning; lighter background load on the PC"],
+        },
+      },
       {
         version: "1.0.13",
         date: "2026-12-17",
