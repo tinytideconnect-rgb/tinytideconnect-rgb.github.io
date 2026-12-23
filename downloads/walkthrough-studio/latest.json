@@ -1,5 +1,6 @@
 {
-    "url":  "https://github.com/tinytideconnect-rgb/tinytideconnect-rgb.github.io/releases/download/walkthrough-studio-v1.0.13/WalkthroughStudio-Setup-1.0.13.exe",
-    "version":  "1.0.13",
-    "notes":  ""
+    "notes":  "Своё окно вместо Edge, защита от зависаний при нехватке памяти, обновление в одну кнопку",
+    "url":  "https://github.com/tinytideconnect-rgb/tinytideconnect-rgb.github.io/releases/download/walkthrough-studio-v1.0.14/WalkthroughStudio-Setup-1.0.14.exe",
+    "version":  "1.0.14",
+    "sha256":  "34a2b3f5bd35d47d85486e0f16f135a003dfdecf3fbd56090f2c402658adb119"
 }
