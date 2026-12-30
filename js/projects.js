@@ -276,18 +276,18 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.1.1",
-    updated: "2026-12-21",
-    released: "2026-12-21T00:37",
+    version: "1.1.2",
+    updated: "2026-12-30",
+    released: "2026-12-30T16:45",
     downloads: {
-      windows: { url: RELEASES + "vibesound-v1.1.1/VibeSound-Setup-1.1.1.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.1.exe" },
-      android: { url: RELEASES + "vibesound-v1.1.1/VibeSound.apk", size: "68 МБ", file: "VibeSound.apk" },
+      windows: { url: RELEASES + "vibesound-v1.1.2/VibeSound-Setup-1.1.2.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.2.exe" },
+      android: { url: RELEASES + "vibesound-v1.1.2/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
     },
     extraFiles: [
       {
         platform: "android",
         label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
-        url: RELEASES + "vibesound-v1.1.1/VibeSound-old-32bit-phones.apk",
+        url: RELEASES + "vibesound-v1.1.2/VibeSound-old-32bit-phones.apk",
         size: "62 МБ",
         file: "VibeSound-old-32bit-phones.apk",
       },
@@ -311,6 +311,43 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.1.2",
+        date: "2026-12-30",
+        downloads: {
+          windows: { url: RELEASES + "vibesound-v1.1.2/VibeSound-Setup-1.1.2.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.2.exe" },
+          android: { url: RELEASES + "vibesound-v1.1.2/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
+        },
+        extraFiles: [
+          {
+            platform: "android",
+            label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
+            url: RELEASES + "vibesound-v1.1.2/VibeSound-old-32bit-phones.apk",
+            size: "62 МБ",
+            file: "VibeSound-old-32bit-phones.apk",
+          },
+        ],
+        notes: {
+          ru: [
+            {
+              title: "Исправлено",
+              items: [
+                "«Source error — Response code: 403»: музыка снова играет",
+                "yt-dlp проверяет обновления каждый день (Android и Windows), а если YouTube откажет, приложение само обновит его и попробует снова",
+              ],
+            },
+          ],
+          en: [
+            {
+              title: "Fixed",
+              items: [
+                "\"Source error — Response code: 403\": music plays again",
+                "yt-dlp is checked for updates daily (Android and Windows), and if YouTube refuses a stream, the app updates it and retries on its own",
+              ],
+            },
+          ],
+        },
+      },
       {
         version: "1.1.1",
         date: "2026-12-21",
