@@ -276,18 +276,18 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.1.3",
+    version: "1.1.4",
     updated: "2026-12-30",
-    released: "2026-12-30T17:30",
+    released: "2026-12-30T18:30",
     downloads: {
-      windows: { url: RELEASES + "vibesound-v1.1.3/VibeSound-Setup-1.1.3.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.3.exe" },
-      android: { url: RELEASES + "vibesound-v1.1.3/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
+      windows: { url: RELEASES + "vibesound-v1.1.4/VibeSound-Setup-1.1.4.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.4.exe" },
+      android: { url: RELEASES + "vibesound-v1.1.4/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
     },
     extraFiles: [
       {
         platform: "android",
         label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
-        url: RELEASES + "vibesound-v1.1.3/VibeSound-old-32bit-phones.apk",
+        url: RELEASES + "vibesound-v1.1.4/VibeSound-old-32bit-phones.apk",
         size: "62 МБ",
         file: "VibeSound-old-32bit-phones.apk",
       },
@@ -311,6 +311,43 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.1.4",
+        date: "2026-12-30",
+        downloads: {
+          windows: { url: RELEASES + "vibesound-v1.1.4/VibeSound-Setup-1.1.4.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.4.exe" },
+          android: { url: RELEASES + "vibesound-v1.1.4/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
+        },
+        extraFiles: [
+          {
+            platform: "android",
+            label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
+            url: RELEASES + "vibesound-v1.1.4/VibeSound-old-32bit-phones.apk",
+            size: "62 МБ",
+            file: "VibeSound-old-32bit-phones.apk",
+          },
+        ],
+        notes: {
+          ru: [
+            {
+              title: "Исправлено",
+              items: [
+                "Когда пропадает интернет, приложение пишет «Нет соединения с интернетом» и само пробует загрузить трек снова",
+                "Android: запрос к YouTube, упавший с «Network is unreachable», повторяется по IPv4",
+              ],
+            },
+          ],
+          en: [
+            {
+              title: "Fixed",
+              items: [
+                "When the connection drops, the app says \"No internet connection\" and retries loading the track on its own",
+                "Android: a YouTube request that fails with \"Network is unreachable\" is retried over IPv4",
+              ],
+            },
+          ],
+        },
+      },
       {
         version: "1.1.3",
         date: "2026-12-30",
