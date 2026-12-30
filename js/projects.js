@@ -652,11 +652,11 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "2.0.0",
-    updated: "2026-12-21",
-    released: "2026-12-21T21:53",
+    version: "2.0.1",
+    updated: "2026-12-30",
+    released: "2026-12-30T23:03",
     downloads: {
-      windows: { url: RELEASES + "claude-workspace-v2.0.0/ClaudeWorkspace-Setup-2.0.0.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.0.exe" },
+      windows: { url: RELEASES + "claude-workspace-v2.0.1/ClaudeWorkspace-Setup-2.0.1.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.1.exe" },
     },
     requirements: {
       windows: {
@@ -665,6 +665,17 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "2.0.1",
+        date: "2026-12-30",
+        downloads: {
+          windows: { url: RELEASES + "claude-workspace-v2.0.1/ClaudeWorkspace-Setup-2.0.1.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.1.exe" },
+        },
+        notes: {
+          ru: ["Новый выбор папки прямо в окне вместо старого диалога Windows", "Предложения: новые папки рядом с вашими проектами — добавляются в один клик", "Поиск, вставка пути, быстрые места и создание папки", "Всё управляется с клавиатуры"],
+          en: ["A new folder picker inside the app instead of the old Windows dialog", "Suggestions: new folders next to your projects, one click to pick", "Search, path pasting, quick places and creating folders", "Full keyboard control"],
+        },
+      },
       {
         version: "2.0.0",
         date: "2026-12-21",
