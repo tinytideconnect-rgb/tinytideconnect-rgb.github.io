@@ -276,18 +276,18 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "1.1.2",
+    version: "1.1.3",
     updated: "2026-12-30",
-    released: "2026-12-30T16:45",
+    released: "2026-12-30T17:30",
     downloads: {
-      windows: { url: RELEASES + "vibesound-v1.1.2/VibeSound-Setup-1.1.2.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.2.exe" },
-      android: { url: RELEASES + "vibesound-v1.1.2/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
+      windows: { url: RELEASES + "vibesound-v1.1.3/VibeSound-Setup-1.1.3.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.3.exe" },
+      android: { url: RELEASES + "vibesound-v1.1.3/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
     },
     extraFiles: [
       {
         platform: "android",
         label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
-        url: RELEASES + "vibesound-v1.1.2/VibeSound-old-32bit-phones.apk",
+        url: RELEASES + "vibesound-v1.1.3/VibeSound-old-32bit-phones.apk",
         size: "62 МБ",
         file: "VibeSound-old-32bit-phones.apk",
       },
@@ -311,6 +311,37 @@ window.PROJECTS = [
       },
     },
     changelog: [
+      {
+        version: "1.1.3",
+        date: "2026-12-30",
+        downloads: {
+          windows: { url: RELEASES + "vibesound-v1.1.3/VibeSound-Setup-1.1.3.exe", size: "102 МБ", file: "VibeSound-Setup-1.1.3.exe" },
+          android: { url: RELEASES + "vibesound-v1.1.3/VibeSound.apk", size: "69 МБ", file: "VibeSound.apk" },
+        },
+        extraFiles: [
+          {
+            platform: "android",
+            label: { ru: "APK для старых 32-битных телефонов", en: "APK for older 32-bit phones" },
+            url: RELEASES + "vibesound-v1.1.3/VibeSound-old-32bit-phones.apk",
+            size: "62 МБ",
+            file: "VibeSound-old-32bit-phones.apk",
+          },
+        ],
+        notes: {
+          ru: [
+            {
+              title: "Исправлено",
+              items: ["«Source error — Response code: 403» после переустановки на Android: yt-dlp теперь обновляется и в этом случае"],
+            },
+          ],
+          en: [
+            {
+              title: "Fixed",
+              items: ["\"Source error — Response code: 403\" after reinstalling on Android: yt-dlp now updates in that case too"],
+            },
+          ],
+        },
+      },
       {
         version: "1.1.2",
         date: "2026-12-30",
