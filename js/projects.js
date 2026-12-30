@@ -652,19 +652,30 @@ window.PROJECTS = [
       ],
     },
     featured: true,
-    version: "2.0.1",
+    version: "2.0.2",
     updated: "2026-12-30",
-    released: "2026-12-30T23:03",
+    released: "2026-12-30T23:13",
     downloads: {
-      windows: { url: RELEASES + "claude-workspace-v2.0.1/ClaudeWorkspace-Setup-2.0.1.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.1.exe" },
+      windows: { url: RELEASES + "claude-workspace-v2.0.2/ClaudeWorkspace-Setup-2.0.2.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.2.exe" },
     },
     requirements: {
       windows: {
-        ru: ["Windows 10 / 11 (64-bit)", "Microsoft Edge (уже есть в Windows)", "Установленный Claude Code", "Необязательно: Godot, git, VS Code", "Права администратора не нужны"],
-        en: ["Windows 10 / 11 (64-bit)", "Microsoft Edge (built into Windows)", "Claude Code installed", "Optional: Godot, git, VS Code", "No administrator rights required"],
+        ru: ["Windows 10 / 11 (64-bit)", "WebView2 (уже есть в Windows 10 / 11)", "Установленный Claude Code", "Необязательно: Godot, git, VS Code", "Права администратора не нужны"],
+        en: ["Windows 10 / 11 (64-bit)", "WebView2 (built into Windows 10 / 11)", "Claude Code installed", "Optional: Godot, git, VS Code", "No administrator rights required"],
       },
     },
     changelog: [
+      {
+        version: "2.0.2",
+        date: "2026-12-30",
+        downloads: {
+          windows: { url: RELEASES + "claude-workspace-v2.0.2/ClaudeWorkspace-Setup-2.0.2.exe", size: "13 МБ", file: "ClaudeWorkspace-Setup-2.0.2.exe" },
+        },
+        notes: {
+          ru: ["Своё окно программы вместо окна Microsoft Edge: своя иконка и кнопка на панели задач", "Повторный запуск показывает уже открытое окно", "Перед закрытием спрашивает, если идут сессии или есть несохранённые правки"],
+          en: ["The app has its own window instead of a Microsoft Edge one, with its own icon and taskbar button", "Opening it again brings up the window you already have", "Asks before closing if sessions are running or edits are unsaved"],
+        },
+      },
       {
         version: "2.0.1",
         date: "2026-12-30",
